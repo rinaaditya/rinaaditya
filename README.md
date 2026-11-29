@@ -4,7 +4,7 @@ Supply chain and operational analytics in SQL and Python. Practical models groun
 
 ## Projects
 
-- **[Demand forecasting](https://github.com/zahhri/forecast-accuracy-sql)** (SQL, Python): Comparing forecast horizons and models across SKU demand patterns.
+- **Demand forecasting** ([SQL](https://github.com/rinaaditya/forecast-accuracy-sql), [Python](https://github.com/rinaaditya/forecast-modelling-python)): Comparing forecast horizons and models across SKU demand patterns.
 - **Safety stock & ABC/XYZ** (SQL, Python): Segmenting SKUs and sizing safety stock under lead time and demand variability.
 - **On-time delivery & PO tracking** (SQL): Identifying supplier delays and open POs that distort supply visibility.
 - **Replenishment & overrides** (Python): Testing when manual planner judgement improves on system order suggestions.
